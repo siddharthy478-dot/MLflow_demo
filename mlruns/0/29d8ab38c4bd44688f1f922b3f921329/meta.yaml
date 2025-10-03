@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/SIDDHARTH/Desktop/mlruns/0/29d8ab38c4bd44688f1f922b3f921329/artifacts
+end_time: 1759457721684
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 29d8ab38c4bd44688f1f922b3f921329
+run_name: resilient-hen-516
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759457718664
+status: 3
+tags: []
+user_id: SIDDHARTH

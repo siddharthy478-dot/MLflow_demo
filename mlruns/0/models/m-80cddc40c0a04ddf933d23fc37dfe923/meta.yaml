@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/SIDDHARTH/Desktop/mlruns/0/models/m-80cddc40c0a04ddf933d23fc37dfe923/artifacts
+creation_timestamp: 1759457718858
+experiment_id: '0'
+last_updated_timestamp: 1759457721673
+model_id: m-80cddc40c0a04ddf933d23fc37dfe923
+model_type: null
+name: model
+source_run_id: 29d8ab38c4bd44688f1f922b3f921329
+status: 2
+status_message: null

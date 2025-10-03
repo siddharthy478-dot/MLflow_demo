@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/SIDDHARTH/Desktop/mlruns/0/e2797d91bce24b30af3aae04adff1761/artifacts
+end_time: 1759457683850
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e2797d91bce24b30af3aae04adff1761
+run_name: suave-stoat-782
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759457679353
+status: 3
+tags: []
+user_id: SIDDHARTH
